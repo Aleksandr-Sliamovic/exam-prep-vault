@@ -1,0 +1,15 @@
+# Course material is usually copyrighted: never commit it
+Courses/*/Sources/**
+
+# Obsidian's own settings and state
+.obsidian/
+.trash/
+
+# Local agent settings and generated files
+.claude/settings.local.json
+CLAUDE.local.md
+.cache/
+__pycache__/
+
+.DS_Store
+Thumbs.db
