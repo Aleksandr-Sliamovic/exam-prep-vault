@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(/Exams.md)",
+      "Edit(/Study Schedule.md)",
+      "Edit(/Courses/**)",
+      "Bash(python tools/pdf_pages.py *)",
+      "PowerShell(python tools/pdf_pages.py *)"
+    ]
+  }
+}
